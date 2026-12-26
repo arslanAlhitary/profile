@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>صالة — Hall | أرسلان الهتاري</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/profile/profile-square-1.jpg" rel="icon">
+  <!-- <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon"> -->
+
+  <!-- Fonts -->
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/custom.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Style
+  * Template URL: https://bootstrapmade.com/style-bootstrap-portfolio-template/
+  * Updated: Jul 02 2025 with Bootstrap v5.3.7
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+
+  <style>
+    /* الزر */
+    .theme-toggle {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      z-index: 9999;
+      cursor: pointer;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+    }
+
+    /* السلايدر iOS */
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 50px;
+      height: 28px;
+      margin-right: 8px;
+    }
+
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: var(--surface-color);
+      transition: 0.4s;
+      border-radius: 34px;
+    }
+
+    .slider::before {
+      position: absolute;
+      content: "";
+      height: 22px;
+      width: 22px;
+      left: 3px;
+      bottom: 3px;
+      background-color: var(--default-color);
+      transition: 0.4s;
+      border-radius: 50%;
+    }
+
+    input:checked+.slider::before {
+      transform: translateX(22px);
+    }
+
+    /* وضعية الداكن */
+    body.dark-mode {
+      --background-color: #0d1117;
+      --surface-color: #161b22;
+      --default-color: #c9d1d9;
+      --heading-color: #79c0ff;
+      --accent-color: #1f6feb;
+      --contrast-color: #ffffff;
+      --nav-color: #c9d1d9;
+      --nav-hover-color: #58a6ff;
+      --nav-mobile-background-color: #161b22;
+      --nav-dropdown-background-color: #161b22;
+      --nav-dropdown-color: #d0d7de;
+      --nav-dropdown-hover-color: #ffffff;
+    }
+
+    /* تطبيق الألوان */
+    body {
+      background: var(--background-color);
+      color: var(--default-color);
+    }
+  </style>
+</head>
+
+<body class="portfolio-details-page" style="direction: rtl;">
+
+
+
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+
+    <button id="theme-toggle" class="theme-toggle">
+      <i class="bi bi-moon-stars" id="theme-icon"></i>
+    </button>
+
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.webp" alt=""> -->
+        <!-- Uncomment the line below if you also wish to use an text logo -->
+        <!-- <h1 class="sitename">Style</h1>  -->
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+
+        <div class="profile-img">
+          <img src="assets/img/profile/profile-square-1.jpg" alt="" class="img-fluid rounded-circle">
+        </div>
+
+        <a href="index.html" class="logo d-flex align-items-center justify-content-center active">
+          <!-- Uncomment the line below if you also wish to use an image logo -->
+          <!-- <img src="assets/img/logo.webp" alt=""> -->
+          <h1 class="sitename">Arslan Alhitari</h1>
+        </a>
+
+        <div class="social-links text-center">
+          <!-- <a href="index.html#" class="twitter"><i class="bi bi-twitter-x"></i></a> -->
+          <a href="https://www.facebook.com/arslan.alhitari/" class="facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/arslanalhitari/?utm_source=qr&r=nametag" class="instagram"><i
+              class="bi bi-instagram"></i></a>
+          <!-- <a href="index.html#" class="google-plus"><i class="bi bi-skype"></i></a> -->
+          <a href="https://www.linkedin.com/in/arslan-alhitari-061259372?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            class="linkedin"><i class="bi bi-linkedin"></i></a>
+        </div>
+
+        <ul>
+          <li><a href="index.html#hero">الرئيسية</a></li>
+          <li><a href="index.html#about">من أنا</a></li>
+          
+          <li><a href="index.html#portfolio">البورت فوليو</a></li>
+          
+          <li><a href="index.html#contact">التواصل</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+  <main class="main"><div class="page-title light-background"><div class="container d-lg-flex justify-content-between align-items-center"><h1 class="mb-2 mb-lg-0">صالة — Hall</h1><nav class="breadcrumbs"><ol><li><a href="index.html#portfolio">أعمالي</a></li><li class="current">صالة — Hall</li></ol></nav></div></div>
+<section id="portfolio-details" class="portfolio-details section"><div class="container"><div class="row gy-4">
+<div class="col-lg-6" data-aos="fade-up"><div class="portfolio-details-media"><div class="main-image"><div class="portfolio-details-slider swiper init-swiper" dir="ltr"><script type="application/json" class="swiper-config">{"loop":true,"speed":800,"autoplay":{"delay":5000},"slidesPerView":1,"navigation":{"nextEl":".swiper-button-next","prevEl":".swiper-button-prev"}}</script><div class="swiper-wrapper"><div class="swiper-slide"><img src="assets/img/work/hall-1.webp" alt="صالة — Hall"></div><div class="swiper-slide"><img src="assets/img/work/hall-2.webp" alt="صالة — Hall"></div><div class="swiper-slide"><img src="assets/img/work/hall-3.webp" alt="صالة — Hall"></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div></div></div>
+<div class="thumbnail-grid"><div class="row g-2 mt-3"><div class="col-3"><a href="assets/img/work/hall-1.webp" class="glightbox" data-gallery="d-hall"><img src="assets/img/work/hall-1.webp" alt="" class="img-fluid"></a></div><div class="col-3"><a href="assets/img/work/hall-2.webp" class="glightbox" data-gallery="d-hall"><img src="assets/img/work/hall-2.webp" alt="" class="img-fluid"></a></div><div class="col-3"><a href="assets/img/work/hall-3.webp" class="glightbox" data-gallery="d-hall"><img src="assets/img/work/hall-3.webp" alt="" class="img-fluid"></a></div></div></div><div class="tech-stack-badges"><span>تطبيق العملاء</span><span>لوحات تحكم</span><span>نظام محاسبي</span></div></div></div>
+<div class="col-lg-6" data-aos="fade-up" data-aos-delay="100"><div class="portfolio-details-content"><div class="project-meta"><div class="badge-wrapper"><span class="project-badge">منصة حجز</span></div></div><h2 class="project-title">صالة — Hall</h2><div class="project-overview"><p class="lead">منصة تجمع القاعات والفساتين والفنانين والكوشات وكل مستلزمات الأعراس في مكان واحد.</p><div class="accordion project-accordion" id="acc"><div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#c0"><i class="bi bi-clipboard-data ms-2"></i> نظرة عامة</button></h2><div id="c0" class="accordion-collapse collapse show" data-bs-parent="#acc"><div class="accordion-body"><p>منصة تجمع القاعات والفساتين والفنانين والكوشات وكل مستلزمات الأعراس في مكان واحد.</p></div></div></div><div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c1"><i class="bi bi-exclamation-diamond ms-2"></i> التحدي</button></h2><div id="c1" class="accordion-collapse collapse" data-bs-parent="#acc"><div class="accordion-body"><p>تجهيزات العرس موزعة بين جهات كثيرة، ويصعب على العميل معرفة المتاح ومقارنته.</p></div></div></div><div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c2"><i class="bi bi-award ms-2"></i> الحل</button></h2><div id="c2" class="accordion-collapse collapse" data-bs-parent="#acc"><div class="accordion-body"><p>منصة واحدة يدخلها العميل للحجز، ولكل صاحب صالة أو متجر لوحته، وللشركة لوحة تنظم العمليات.</p></div></div></div></div></div>
+<div class="project-features"><h3><i class="bi bi-stars"></i> أهم المميزات</h3><ul class="feature-list"><li><i class="bi bi-check2-circle"></i> دخول منفصل للشركة وصاحب الصالة أو المتجر والعميل</li><li><i class="bi bi-check2-circle"></i> تقويم يوضح المواعيد المتاحة</li><li><i class="bi bi-check2-circle"></i> لوحة تحكم لمحلات الفساتين والكوشات</li><li><i class="bi bi-check2-circle"></i> نظام محاسبي لإدارة الحجوزات</li><li><i class="bi bi-check2-circle"></i> صلاحيات وحماية للبيانات</li><li><i class="bi bi-check2-circle"></i> قابلة لربط بوابات الدفع مثل مدى وApple Pay</li></ul></div>
+<div class="cta-buttons"><a href="water.html" class="btn-next-project">المشروع التالي <i class="bi bi-arrow-left"></i></a></div></div></div></div></div></section></main>
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="container">
+
+      <div class="copyright text-center">
+        <p>© <span>جميع الحقوق محفوظة</span> <strong class="px-1 sitename">Arslan</strong> <span>2026</span></p>
+      </div>
+
+      <div class="social-links d-flex justify-content-center">
+
+        
+        <a href="https://www.facebook.com/arslan.alhitari/" target="_blank"><i class="bi bi-facebook"></i></a>
+        <a href="https://www.instagram.com/arslanalhitari/?utm_source=qr&r=nametag" target="_blank"><i
+            class="bi bi-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/arslan-alhitari-061259372?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+          target="_blank"><i class="bi bi-linkedin"></i></a>
+
+      </div>
+
+      <div class="credits">
+        Designed & Developed by <a href="https://wa.me/966550776528" target="_blank">Arslan Alhitari
+        </a>
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    const toggleBtn = document.getElementById("theme-toggle");
+    const themeIcon = document.getElementById("theme-icon");
+
+    // تحميل الثيم من التخزين
+    if (localStorage.getItem("theme") === "dark") {
+      document.body.classList.add("dark-mode");
+      themeIcon.classList.replace("bi-moon-stars", "bi-brightness-high");
+    }
+
+    // تبديل الوضع عند الضغط
+    toggleBtn.addEventListener("click", () => {
+      document.body.classList.toggle("dark-mode");
+
+      if (document.body.classList.contains("dark-mode")) {
+        themeIcon.classList.replace("bi-moon-stars", "bi-brightness-high");
+        localStorage.setItem("theme", "dark");
+      } else {
+        themeIcon.classList.replace("bi-brightness-high", "bi-moon-stars");
+        localStorage.setItem("theme", "light");
+      }
+    });
+  </script>
+
+
+
+</body>
+
+</html>
